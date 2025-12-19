@@ -1,0 +1,5 @@
+Rank,ProbabilityScore,Name,Title,Company,PersonLocation,CompanyHQ,Email,LinkedInURL,RoleFitScore,CompanyFundingScore,TechnographicScore,HubLocationScore,ScientificIntentScore,Notes
+1,95,Dr. Alice Smith,Director of Safety Assessment,SeriesB Biotech,Cambridge,MA,Cambridge,MA,alice.smith@seriesbbiotech.com,https://www.linkedin.com/in/example-alice,30,20,15,10,20,"Series B biotech; recent DILI paper; Boston hub"
+2,78,Dr. Bob Lee,Head of Investigative Toxicology,Onco3D Therapeutics,Basel,Basel,Switzerland,bob.lee@onco3d.com,https://www.linkedin.com/in/example-bob,25,15,15,10,13,"Uses 3D models; active in liver models"
+3,52,Dr. Carol Tan,Senior Scientist Toxicology,StartupX Therapeutics,Remote (Texas),Boston,MA,carol.tan@startupx.com,https://www.linkedin.com/in/example-carol,20,10,10,10,2,"Early-stage; some NAM interest"
+4,18,John Doe,Research Associate,BioAssist Labs,Remote (Ohio),Unknown,john.doe@bioassist.com,https://www.linkedin.com/in/example-john,8,0,5,0,5,"Junior; no clear liver/3D focus"
